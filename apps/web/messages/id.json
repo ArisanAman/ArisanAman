@@ -1,0 +1,1014 @@
+{
+  "common": {
+    "home": "Beranda",
+    "login": "Masuk",
+    "getStarted": "Mulai Sekarang",
+    "openApp": "Buka Aplikasi",
+    "launchApp": "Buka Aplikasi",
+    "viewOnGitHub": "Lihat di GitHub",
+    "features": "Fitur",
+    "howItWorks": "Cara Kerja",
+    "security": "Keamanan",
+    "faq": "FAQ",
+    "waitingList": "Waiting List",
+    "backToHome": "Kembali ke Beranda",
+    "back": "Kembali",
+    "continue": "Lanjutkan",
+    "cancel": "Batal",
+    "save": "Simpan",
+    "confirm": "Konfirmasi",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "success": "Berhasil",
+    "active": "Aktif",
+    "pending": "Menunggu",
+    "completed": "Selesai",
+    "period": "Periode",
+    "members": "anggota",
+    "month": "bulan",
+    "week": "minggu",
+    "perMonth": "/bulan",
+    "perWeek": "/minggu"
+  },
+  "header": {
+    "balance": "Saldo",
+    "preparingWallet": "Menyiapkan wallet...",
+    "creatingWallet": "Membuat wallet...",
+    "loadingProfile": "Memuat profil...",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "logout": "Keluar",
+    "addressCopied": "Alamat wallet disalin!",
+    "debtNFTBadge": "{count} Debt NFT",
+    "debtNFTTooltip": "Tidak dapat menjamin anggota"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "arisan": "Arisan",
+    "history": "Riwayat",
+    "faq": "Bantuan & FAQ",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "createNew": "Buat Arisan Baru",
+    "poweredBy": "🔐 Powered by Blockchain",
+    "secureNote": "Semua transaksi tercatat di Mantle L2. Aman, transparan, dan tanpa biaya gas."
+  },
+  "dashboard": {
+    "welcome": "Selamat datang",
+    "subtitle": "Kelola arisan digital Anda dengan mudah dan aman",
+    "createNew": "Buat Arisan Baru",
+    "availableBalance": "Saldo Tersedia",
+    "lockedFunds": "Dana Terkunci",
+    "securityDeposit": "Uang jaminan",
+    "myArisan": "Arisan Saya",
+    "myArisanDesc": "Arisan yang Anda ikuti",
+    "noArisan": "Anda belum bergabung dengan arisan manapun",
+    "quickInfo": "Info Cepat",
+    "totalArisan": "Total Arisan",
+    "activeArisan": "Arisan Aktif",
+    "asAdmin": "Sebagai Admin",
+    "debtWarning": "Anda memiliki {count} Debt NFT",
+    "totalDebt": "Total utang",
+    "payDebt": "Lunasi utang untuk mengembalikan reputasi Anda."
+  },
+  "circles": {
+    "title": "Arisan",
+    "subtitle": "Jelajahi dan kelola arisan Anda",
+    "search": "Cari arisan...",
+    "all": "Semua",
+    "admin": "Admin",
+    "member": "Anggota",
+    "public": "Publik",
+    "allCategories": "Semua Kategori",
+    "categories": {
+      "padukuhan": "Padukuhan",
+      "ibu": "Ibu-ibu",
+      "satpam": "Satpam",
+      "olahraga": "Olahraga",
+      "kantor": "Kantor",
+      "lainnya": "Lainnya"
+    },
+    "noMatch": "Tidak ada arisan yang cocok",
+    "noArisan": "Belum ada arisan",
+    "contribution": "Iuran",
+    "deposit": "Jaminan"
+  },
+  "circle": {
+    "notFound": "Pool tidak ditemukan",
+    "activeMembers": "anggota aktif",
+    "copyLink": "Salin Link Undangan",
+    "linkCopied": "Link berhasil disalin!",
+    "shareLink": "Bagikan link ini ke calon anggota",
+    "requestJoin": "Minta Gabung",
+    "waitingApproval": "Menunggu Persetujuan Admin",
+    "payContribution": "Setor Iuran",
+    "claimPayout": "Klaim Payout",
+    "payDeposit": "Bayar Jaminan",
+    "stats": {
+      "contributionMonth": "Iuran/Bulan",
+      "contributionWeek": "Iuran/Minggu",
+      "contribution": "Iuran",
+      "securityDeposit": "Uang Jaminan",
+      "totalPot": "Total Pot",
+      "members": "Anggota"
+    },
+    "yield": {
+      "title": "Estimasi Yield (5% APY)",
+      "desc": "Dana pool menghasilkan bunga selama arisan berlangsung",
+      "perMonth": "Est. yield per bulan",
+      "perWeek": "Est. yield per minggu",
+      "total": "Total est"
+    },
+    "funds": {
+      "title": "Dana Tersedia",
+      "balance": "Saldo",
+      "deposit": "Jaminan",
+      "withdrawBalance": "Tarik Saldo",
+      "withdrawDeposit": "Tarik Jaminan"
+    },
+    "admin": {
+      "actions": "Admin Actions",
+      "setRotationFirst": "Set urutan giliran dulu sebelum aktivasi",
+      "readyActivate": "Pool siap diaktivasi",
+      "needMembers": "Butuh minimal 3 anggota aktif (saat ini: {count})",
+      "setRotation": "Sesuaikan Urutan",
+      "activatePool": "Aktivasi Pool",
+      "allContributed": "Semua Anggota Sudah Setor",
+      "determineWinner": "Tentukan pemenang untuk periode ini",
+      "shuffle": "Kocok Arisan"
+    },
+    "memberList": "Daftar Anggota",
+    "memberListDesc": "Anggota dalam lingkaran ini",
+    "noMembers": "Belum ada anggota",
+    "you": "Anda",
+    "contributed": "Sudah Setor",
+    "notContributed": "Belum Setor",
+    "waitingDeposit": "Menunggu Deposit",
+    "pendingApproval": "Menunggu Persetujuan",
+    "pendingMembers": "Calon Anggota",
+    "vouch": "Jamin",
+    "approve": "Setujui",
+    "needVouch": "Perlu dijamin dulu sebelum bisa disetujui",
+    "vouched": "Dijamin {count} orang",
+    "noVouch": "Belum ada yang menjamin",
+    "alreadyVouched": "Anda sudah menjamin anggota ini sebelumnya",
+    "cannotVouchDebtNFT": "Anda memiliki Debt NFT, tidak dapat menjamin anggota",
+    "cannotVouchEligibility": "Anda belum memenuhi syarat untuk menjamin (perlu menyelesaikan minimal 1 pool tanpa default)",
+    "vouching": "Menjamin...",
+    "currentPeriod": "Periode Saat Ini",
+    "winner": "Pemenang Periode",
+    "status": "Status",
+    "readyShuffle": "Siap dikocok",
+    "waitingContributions": "Menunggu semua setor",
+    "paidCount": "Sudah setor",
+    "paymentDate": "Tanggal bayar",
+    "everyDate": "Setiap tgl",
+    "winnerHistory": "Riwayat Pemenang",
+    "socialVouch": "Jaminan Sosial",
+    "vouchRequired": "Pool ini mewajibkan vouch untuk anggota baru.",
+    "vouchOptional": "Vouch opsional di pool ini.",
+    "shareInvite": "Bagikan Link",
+    "inviteOthers": "Undang orang lain untuk bergabung"
+  },
+  "modals": {
+    "depositConfirm": {
+      "title": "Konfirmasi Pembayaran Jaminan",
+      "desc": "Anda akan membayar uang jaminan untuk bergabung dengan arisan ini.",
+      "amount": "Jumlah Jaminan",
+      "yourBalance": "Saldo Anda",
+      "insufficient": "Saldo tidak cukup! Anda membutuhkan {amount} IDRX lagi.",
+      "note": "Uang jaminan akan dikembalikan setelah arisan selesai, selama Anda tidak gagal bayar.",
+      "payNow": "Bayar Sekarang"
+    },
+    "contributeConfirm": {
+      "title": "Konfirmasi Setor Iuran",
+      "desc": "Anda akan menyetor iuran untuk periode {period}.",
+      "amount": "Jumlah Iuran",
+      "payNow": "Setor Sekarang"
+    },
+    "rotationOrder": {
+      "title": "Atur Urutan Giliran",
+      "desc": "Tentukan siapa saja yang eligible menerima payout.",
+      "activeMembers": "Anggota Aktif ({count} orang):",
+      "howItWorks": "Cara Kerja Arisan:",
+      "step1": "Konfirmasi daftar anggota yang sudah bayar jaminan. Langkah ini harus dilakukan SEBELUM pool diaktifkan.",
+      "step2": "Dilakukan SETIAP BULAN setelah semua setor. Secara acak memilih pemenang dari yang belum pernah menang.",
+      "confirmOrder": "Konfirmasi Urutan"
+    },
+    "vouch": {
+      "title": "Jamin Anggota",
+      "desc": "Anda akan menjamin {name} dengan dana Anda.",
+      "amount": "Jumlah Jaminan (IDRX)",
+      "placeholder": "Masukkan jumlah",
+      "minimum": "Minimum: {amount} (1x iuran)",
+      "warning": "⚠️ Jika {name} tidak membayar iuran, dana jaminan Anda akan digunakan untuk menutupi kerugian. Semakin besar jaminan, semakin dipercaya.",
+      "vouchNow": "Jamin Sekarang"
+    },
+    "reportDefault": {
+      "title": "Laporkan Default",
+      "desc": "Anda akan melaporkan {name} karena tidak membayar iuran.",
+      "consequences": "Konsekuensi:",
+      "consequence1": "Anggota akan menerima Debt NFT sebagai bukti utang",
+      "consequence2": "Dana jaminan (security deposit) akan disita",
+      "consequence3": "Reputasi anggota akan terpengaruh",
+      "consequence4": "Jika ada voucher, dana vouch akan digunakan untuk menutup kerugian",
+      "reportNow": "Laporkan Default"
+    }
+  },
+    "create": {
+    "title": "Buat Arisan Baru",
+    "subtitle": "Atur detail arisan dan undang anggota",
+    "redirecting": "Mengalihkan ke halaman arisan...",
+    "tooltips": {
+      "vouch": "Jaminan adalah komitmen untuk menanggung risiko jika anggota gagal bayar. Semakin tinggi jaminan, semakin dipercaya.",
+      "deposit": "Uang jaminan yang dikunci saat bergabung. Akan dikembalikan setelah arisan selesai jika tidak ada gagal bayar.",
+      "yield": "Potensi keuntungan dari menerima pembayaran lebih awal dibanding menunggu giliran terakhir.",
+      "contribution": "Iuran bulanan yang harus dibayar setiap anggota untuk pool arisan.",
+      "rotation": "Periode berputar dimana setiap anggota mendapat giliran menerima total iuran.",
+      "category": "Kategori atau komunitas untuk mengkelompokkan arisan (misal: padukuhan, kantor, olahraga)."
+    },
+    "step1": {
+      "title": "Detail Arisan",
+      "desc": "Nama dan jumlah anggota",
+      "name": "Nama Arisan",
+      "namePlaceholder": "contoh: Arisan Keluarga Besar",
+      "category": "Kategori Komunitas",
+      "categories": {
+        "padukuhan": "Padukuhan / Kelurahan",
+        "ibu": "Ibu-ibu / PKK",
+        "satpam": "Satpam / Keamanan",
+        "olahraga": "Olahraga (Padel, Futsal, dll)",
+        "kantor": "Kantor / Perusahaan",
+        "lainnya": "Lainnya"
+      },
+      "rotationPeriod": "Periode Putaran",
+      "weekly": "Mingguan",
+      "weeklyDesc": "Arisan berputar setiap minggu",
+      "monthly": "Bulanan",
+      "monthlyDesc": "Arisan berputar setiap bulan",
+      "maxMembers": "Jumlah Anggota Maksimal",
+      "people": "orang",
+      "minMax": "(min. 3, maks. 50)",
+      "memberError": "Jumlah anggota harus antara 3-50 orang"
+    },
+    "step2": {
+      "title": "Iuran Bulanan",
+      "desc": "Jumlah yang dibayarkan setiap periode",
+      "selectAmount": "Pilih Nominal Iuran",
+      "orEnter": "Atau masukkan nominal:",
+      "paymentDate": "Tanggal Pembayaran",
+      "everyDate": "Setiap tanggal",
+      "everyMonth": "setiap bulan",
+      "maxDateNote": "Maksimal tanggal 28 untuk menghindari masalah dengan bulan pendek",
+      "totalPayout": "Total Payout per Giliran",
+      "duration": "Durasi Arisan"
+    },
+    "step3": {
+      "title": "Keamanan",
+      "desc": "Deposit keamanan dan pengaturan vouch",
+      "depositMultiplier": "Multiplier Uang Jaminan",
+      "depositAmount": "Uang jaminan",
+      "vouchRequired": "Wajib Vouch?",
+      "vouchNo": "Tidak Wajib",
+      "vouchNoDesc": "Untuk grup terpercaya",
+      "vouchYes": "Wajib Vouch",
+      "vouchYesDesc": "Keamanan ekstra",
+      "depositInfo": {
+        "title": "Tentang Uang Jaminan",
+        "item1": "Uang jaminan dikunci selama arisan berlangsung",
+        "item2": "Jika anggota gagal bayar iuran, jaminan akan disita",
+        "item3": "Jaminan dikembalikan penuh setelah arisan selesai",
+        "item4": "Semakin tinggi multiplier = semakin aman pool"
+      },
+      "vouchInfo": {
+        "title": "Tentang Vouch (Jaminan Sosial)",
+        "item1": "Anggota lama menjamin anggota baru dengan dana",
+        "item2": "Jika yang dijamin default, voucher juga kena penalti",
+        "item3": "Menciptakan tekanan sosial untuk membayar tepat waktu",
+        "item4": "Cocok untuk pool campuran (ada yang belum kenal)"
+      },
+      "multipliers": {
+        "1x": "Grup terpercaya",
+        "1.5x": "Semi-terpercaya",
+        "2x": "Campuran",
+        "3x": "Keamanan maksimal"
+      }
+    },
+    "step4": {
+      "title": "Ringkasan Arisan",
+      "name": "Nama",
+      "members": "Anggota",
+      "contribution": "Iuran/Bulan",
+      "payout": "Payout",
+      "deposit": "Uang Jaminan",
+      "paymentDate": "Tanggal Bayar",
+      "vouchRequired": "Vouch Wajib",
+      "vouchYes": "Ya - Anggota baru harus dijamin",
+      "vouchNo": "Tidak - Semua bisa langsung gabung",
+      "totalPrepare": "Total yang perlu Anda siapkan",
+      "contributionDeposit": "Iuran + Jaminan",
+      "createArisan": "Buat Arisan",
+      "creating": "Membuat..."
+    },
+    "success": "Arisan berhasil dibuat! 🎉",
+    "successDesc": "{name} telah dibuat. Silakan undang anggota.",
+    "failed": "Gagal membuat arisan",
+    "failedDesc": "Terjadi kesalahan, silakan coba lagi"
+  },
+  "history": {
+    "title": "Riwayat Transaksi",
+    "subtitle": "Riwayat semua transaksi IDRX Anda",
+    "noTransactions": "Belum ada transaksi",
+    "recentTransactions": "Transaksi Terbaru",
+    "types": {
+      "faucet": "Faucet",
+      "topup": "Top Up",
+      "receive": "Diterima",
+      "send": "Dikirim"
+    },
+    "from": "dari",
+    "to": "ke"
+  },
+  "profile": {
+    "title": "Profil",
+    "editTitle": "Edit Profil",
+    "completeTitle": "Lengkapi Profil",
+    "editDesc": "Perbarui informasi profil Anda",
+    "completeDesc": "Lengkapi profil Anda untuk menggunakan fitur notifikasi WhatsApp",
+    "personalInfo": "Informasi Pribadi",
+    "personalInfoDesc": "Data ini digunakan untuk komunikasi dan notifikasi arisan",
+    "fullName": "Nama Lengkap",
+    "fullNamePlaceholder": "Masukkan nama lengkap",
+    "whatsapp": "Nomor WhatsApp",
+    "whatsappPlaceholder": "08xxxxxxxxxx",
+    "whatsappNote": "Nomor ini digunakan untuk menerima reminder pembayaran",
+    "city": "Kota (Opsional)",
+    "cityPlaceholder": "Jakarta, Bandung, dll",
+    "saveChanges": "Simpan Perubahan",
+    "saveContinue": "Simpan & Lanjutkan",
+    "whyWhatsapp": "Kenapa perlu WhatsApp?",
+    "whyWhatsappDesc": "Admin arisan dapat mengirim reminder pembayaran langsung ke WhatsApp Anda. Data Anda aman dan tidak dibagikan ke pihak ketiga.",
+    "profileRequired": "Profil Diperlukan",
+    "profileRequiredDesc": "Silakan lengkapi profil Anda untuk melanjutkan menggunakan aplikasi. Informasi ini diperlukan untuk notifikasi arisan dan komunikasi.",
+    "requiredFields": "Mohon isi semua field yang wajib"
+  },
+  "login": {
+    "welcomeBack": "Selamat datang kembali",
+    "signInDesc": "Masuk untuk mengakses arisan Anda",
+    "continueGoogle": "Lanjutkan dengan Google",
+    "terms": "Ketentuan",
+    "privacy": "Kebijakan Privasi",
+    "agreeTerms": "Dengan melanjutkan, Anda menyetujui",
+    "and": "dan",
+    "walletAuto": "🔐 Wallet Anda dibuat otomatis.",
+    "noSeedPhrase": "Tanpa seed phrase, tanpa biaya gas."
+  },
+  "landing": {
+    "badge": "Dibangun di Mantle L2 • Transaksi Tanpa Gas",
+    "heroLine1": "Arisan tradisional,",
+    "heroLine2": "tanpa risiko penipuan",
+    "heroDesc": "ROSCA on-chain pertama di Indonesia. Deposit keamanan melindungi setiap anggota. Pelanggar dikenai sanksi. Uang Anda aman.",
+    "checkSecurity": "Deposit keamanan wajib",
+    "checkReputation": "Reputasi on-chain",
+    "checkNoCrypto": "Tanpa pengetahuan crypto",
+    "startCircle": "Mulai Circle Anda",
+    "seeHowItWorks": "Lihat Cara Kerja",
+    "stats": {
+      "protectedVolume": "Volume Dilindungi",
+      "activeCircles": "Circle Aktif",
+      "defaultRate": "Tingkat Gagal Bayar",
+      "platformFee": "Biaya Platform Saja"
+    },
+    "problem": {
+      "badge": "Masalahnya",
+      "title": "Arisan tradisional itu",
+      "titleHighlight": "berisiko",
+      "desc": "Miliaran rupiah beredar di grup arisan informal setiap tahun. Ketika kepercayaan rusak, semua rugi.",
+      "traditional": "Arisan Tradisional",
+      "traditionalItems": {
+        "runAway": "Anggota bisa kabur setelah dapat giliran",
+        "noCollateral": "Tidak ada jaminan atau deposit keamanan",
+        "noRecord": "Tidak ada catatan gagal bayar sebelumnya",
+        "trustOnly": "Hanya mengandalkan kepercayaan personal"
+      },
+      "arisanaman": "ArisanAman",
+      "arisanamanItems": {
+        "depositLock": "Deposit keamanan mencegah kabur",
+        "loseDeposit": "Pelanggar kehilangan deposit + dapat Debt NFT",
+        "onChainRep": "Reputasi on-chain selamanya",
+        "smartContract": "Aturan ditegakkan smart contract"
+      }
+    },
+    "howItWorks": {
+      "title": "Cara kerjanya",
+      "desc": "Proses 5 langkah sederhana. Semua terjadi di blockchain, transparan.",
+      "steps": {
+        "step1": {
+          "num": "01",
+          "title": "Buat atau Gabung Circle",
+          "desc": "Admin membuat pool dengan jumlah kontribusi, deposit keamanan, dan batas anggota. Yang lain meminta bergabung."
+        },
+        "step2": {
+          "num": "02",
+          "title": "Kunci Deposit Keamanan",
+          "desc": "Setiap anggota yang disetujui mengunci deposit keamanan mereka. Ini melindungi pool dari pelanggar."
+        },
+        "step3": {
+          "num": "03",
+          "title": "Kontribusi Bulanan",
+          "desc": "Setiap bulan, semua anggota berkontribusi. Masa tenggang 7 hari memastikan semua punya waktu bayar."
+        },
+        "step4": {
+          "num": "04",
+          "title": "Pemenang Dapat Pool",
+          "desc": "Admin menentukan pemenang. Pemenang klaim jumlah pool dikurangi 1.5% biaya platform."
+        },
+        "step5": {
+          "num": "05",
+          "title": "Tarik & Selesai",
+          "desc": "Setelah semua putaran, anggota menarik deposit keamanan mereka. Reputasi diperbarui di blockchain."
+        }
+      }
+    },
+    "features": {
+      "title": "Dibangun untuk keamanan",
+      "desc": "Berbagai lapisan perlindungan memastikan arisan Anda aman dan adil.",
+      "items": {
+        "securityDeposit": {
+          "highlight": "Perlindungan anti-penipuan",
+          "title": "Sistem Deposit Keamanan",
+          "desc": "Setiap anggota mengunci jaminan sebelum bergabung. Pelanggar kehilangan deposit mereka, melindungi anggota lain."
+        },
+        "socialVouching": {
+          "highlight": "Lapisan kepercayaan komunitas",
+          "title": "Vouching Sosial",
+          "desc": "Anggota terpercaya bisa menjamin pendatang baru dengan mempertaruhkan dana mereka sendiri. Menciptakan akuntabilitas komunitas."
+        },
+        "gasless": {
+          "highlight": "Tanpa pengetahuan crypto",
+          "title": "Pengalaman Tanpa Gas",
+          "desc": "Tanpa setup wallet, tanpa biaya gas. Login dengan Google dan mulai segera. Kemudahan Web2, keamanan Web3."
+        },
+        "debtNft": {
+          "highlight": "Riwayat kredit on-chain",
+          "title": "Catatan Debt NFT",
+          "desc": "Pelanggar menerima catatan permanen on-chain. Reputasi mereka mengikuti di semua pool."
+        },
+        "reputation": {
+          "highlight": "Penilaian kredit tanpa kepercayaan",
+          "title": "Sistem Reputasi",
+          "desc": "Bangun skor kredit on-chain Anda. Pool selesai dan tanpa gagal bayar membuka fitur premium."
+        },
+        "transparentFees": {
+          "highlight": "Adil & transparan",
+          "title": "Biaya Transparan",
+          "desc": "Hanya 1.5% biaya dari pembayaran kemenangan. Tanpa biaya tersembunyi. Pembuatan pool, bergabung, dan penarikan GRATIS."
+        }
+      }
+    },
+    "security": {
+      "badge": "Arsitektur Keamanan",
+      "title": "4 lapisan perlindungan",
+      "desc": "Kami tidak hanya mengandalkan kepercayaan. Setiap anggota dilindungi oleh beberapa mekanisme keamanan yang ditegakkan oleh smart contract di blockchain.",
+      "layers": {
+        "layer1": {
+          "title": "Deposit Keamanan",
+          "desc": "Jaminan dikunci sebelum partisipasi"
+        },
+        "layer2": {
+          "title": "Vouching Sosial",
+          "desc": "Anggota komunitas mempertaruhkan untuk pendatang baru"
+        },
+        "layer3": {
+          "title": "Debt NFT",
+          "desc": "Catatan permanen gagal bayar"
+        },
+        "layer4": {
+          "title": "Skor Reputasi",
+          "desc": "Riwayat kredit on-chain"
+        }
+      },
+      "defaultTitle": "Apa yang terjadi ketika seseorang gagal bayar?",
+      "defaultSteps": {
+        "step1": "Admin melaporkan gagal bayar setelah masa tenggang 7 hari",
+        "step2": "Deposit keamanan otomatis dilikuidasi",
+        "step3": "Setiap vouch yang diterima juga dilikuidasi",
+        "step4": "Dana yang dipulihkan mengkompensasi pool",
+        "step5": "Pelanggar menerima Debt NFT (catatan permanen)"
+      }
+    },
+    "comparison": {
+      "title": "Tradisional vs ArisanAman",
+      "feature": "Fitur",
+      "traditional": "Tradisional",
+      "items": {
+        "scamProtection": "Perlindungan Penipuan",
+        "transparentRecords": "Catatan Transparan",
+        "defaultAccountability": "Akuntabilitas Gagal Bayar",
+        "creditHistory": "Riwayat Kredit",
+        "noSetupFee": "Tanpa Biaya Setup",
+        "communityTrust": "Kepercayaan Komunitas"
+      }
+    },
+    "faq": {
+      "title": "Pertanyaan yang sering diajukan",
+      "desc": "Semua yang perlu Anda ketahui tentang ArisanAman",
+      "items": {
+        "q1": {
+          "q": "Apa yang terjadi jika seseorang tidak bayar?",
+          "a": "Jika anggota melewatkan kontribusi setelah masa tenggang 7 hari, admin bisa melaporkan mereka sebagai gagal bayar. Deposit keamanan mereka dilikuidasi untuk mengkompensasi pool, dan mereka menerima Debt NFT yang menandai gagal bayar mereka di blockchain. Setiap vouch yang mereka terima juga dilikuidasi."
+        },
+        "q2": {
+          "q": "Bagaimana pemenang ditentukan?",
+          "a": "Admin memicu penentuan pemenang setelah semua anggota berkontribusi. Pemilihan acak on-chain memilih dari anggota yang memenuhi syarat (yang belum menang). Pemilihan menggunakan data blok untuk keacakan dan sepenuhnya transparan."
+        },
+        "q3": {
+          "q": "Kapan saya bisa menarik deposit keamanan saya?",
+          "a": "Deposit keamanan hanya bisa ditarik setelah pool selesai (semua putaran selesai) atau dibatalkan (sebelum aktivasi). Anggota aktif di pool yang selesai mendapatkan deposit penuh mereka kembali."
+        },
+        "q4": {
+          "q": "Apa itu social vouching?",
+          "a": "Anggota aktif dengan reputasi baik (pool selesai, tanpa gagal bayar) bisa menjamin pendatang baru dengan mengunci dana mereka sendiri. Jika yang dijamin gagal bayar, penjamin kehilangan taruhan mereka. Ini menciptakan akuntabilitas sosial dan membantu pendatang baru bergabung pool."
+        },
+        "q5": {
+          "q": "Apakah saya perlu pengetahuan cryptocurrency?",
+          "a": "Tidak! ArisanAman dirancang untuk semua orang. Cukup login dengan Google, dan semuanya terjadi di balik layar. Tanpa setup wallet, tanpa biaya gas yang perlu dikhawatirkan. Rasanya seperti aplikasi biasa."
+        },
+        "q6": {
+          "q": "Berapa biayanya?",
+          "a": "Membuat pool: GRATIS. Bergabung pool: GRATIS. Kontribusi bulanan: 0% biaya. Penarikan: GRATIS. Satu-satunya biaya adalah 1.5% dari pembayaran kemenangan saat Anda klaim hadiah."
+        },
+        "q7": {
+          "q": "Apa itu Debt NFT?",
+          "a": "Ketika seseorang gagal bayar, mereka menerima NFT yang tidak bisa ditransfer yang secara permanen mencatat gagal bayar mereka di blockchain. Ini berfungsi sebagai catatan kredit on-chain yang bisa diperiksa admin pool lain sebelum menyetujui anggota."
+        },
+        "q8": {
+          "q": "Berapa anggota yang dibutuhkan untuk memulai?",
+          "a": "Minimal 3 anggota aktif (yang sudah mengunci deposit keamanan) diperlukan untuk mengaktifkan pool. Maksimum ditentukan oleh pembuat pool."
+        }
+      }
+    },
+    "cta": {
+      "title": "Siap memulai arisan aman Anda?",
+      "desc": "Buat circle pertama Anda dalam waktu kurang dari 2 menit. Tanpa setup wallet, tanpa biaya gas. Cukup login dengan Google dan undang komunitas Anda."
+    },
+    "footer": {
+      "brand": "arisan",
+      "brandHighlight": "aman",
+      "desc": "ROSCA on-chain pertama untuk Indonesia. Membawa kepercayaan ke tabungan komunitas tradisional melalui teknologi blockchain.",
+      "product": "Produk",
+      "links": "Tautan",
+      "builtFor": "Dibangun untuk Indonesia 🇮🇩 • Mantle Hackathon 2026",
+      "contracts": "Smart contracts di Mantle Sepolia"
+    }
+  },
+  "waitlist": {
+    "badge": "Segera Hadir",
+    "title": "Gabung",
+    "titleHighlight": "Waiting List",
+    "desc": "ArisanAman sedang dalam tahap pengembangan. Daftarkan dirimu sekarang untuk jadi yang pertama mencoba platform arisan on-chain pertama di Indonesia.",
+    "first": "pertama",
+    "stats": {
+      "registered": "Orang sudah daftar",
+      "adminsWaiting": "Admin grup menunggu",
+      "thisWeek": "Daftar minggu ini"
+    },
+    "form": {
+      "title": "Daftar Waiting List",
+      "name": "Nama Lengkap",
+      "namePlaceholder": "Masukkan nama lengkap",
+      "email": "Email",
+      "emailPlaceholder": "contoh@email.com",
+      "whatsapp": "Nomor WhatsApp",
+      "whatsappPlaceholder": "08xxxxxxxxxx",
+      "city": "Kota Domisili",
+      "cityPlaceholder": "Jakarta, Bandung, Surabaya, dll",
+      "role": "Peran di Arisan",
+      "rolePlaceholder": "Pilih peran",
+      "roleAdmin": "Admin/Ketua Arisan",
+      "roleMember": "Anggota",
+      "roleBoth": "Keduanya (Admin & Anggota)",
+      "groupSize": "Ukuran Grup Arisan",
+      "groupSizePlaceholder": "Pilih ukuran",
+      "groupSize5": "5-10 orang",
+      "groupSize11": "11-20 orang",
+      "groupSize21": "21-50 orang",
+      "groupSize50": "50+ orang",
+      "reason": "Apa yang kamu harapkan dari ArisanAman? (opsional)",
+      "reasonPlaceholder": "Ceritakan pengalaman arisanmu atau fitur yang kamu inginkan...",
+      "submit": "Daftar Sekarang",
+      "submitting": "Mendaftarkan...",
+      "privacy": "Data kamu aman dan tidak akan dibagikan ke pihak ketiga."
+    },
+    "benefits": {
+      "title": "Keuntungan Early Adopter 🚀",
+      "earlyAccess": {
+        "title": "Akses Awal Eksklusif",
+        "desc": "Jadilah yang pertama mencoba ArisanAman sebelum publik"
+      },
+      "zeroFee": {
+        "title": "Zero Platform Fee",
+        "desc": "Gratis biaya platform selama 3 bulan pertama untuk early adopters"
+      },
+      "updates": {
+        "title": "Update Langsung",
+        "desc": "Notifikasi langsung saat fitur baru diluncurkan"
+      },
+      "community": {
+        "title": "Komunitas Prioritas",
+        "desc": "Bergabung dengan grup WhatsApp eksklusif early adopters"
+      }
+    },
+    "launch": {
+      "title": "🎯 Target Launch: Q1 2026",
+      "desc": "Kami sedang dalam tahap final development. Kamu akan jadi yang pertama tahu saat ArisanAman siap digunakan."
+    },
+    "shareTip": "💡 Tips: Share halaman ini ke teman-teman arisan kamu agar bisa dapat akses bareng saat launch!",
+    "why": {
+      "title": "Kenapa harus ArisanAman?",
+      "desc": "Arisan tradisional punya risiko besar: anggota kabur setelah dapat giliran, tidak ada jaminan, dan tidak ada rekam jejak. ArisanAman hadir untuk menyelesaikan masalah ini.",
+      "securityDeposit": {
+        "title": "Security Deposit",
+        "desc": "Setiap anggota wajib menyetorkan jaminan sebelum ikut"
+      },
+      "onChainRecord": {
+        "title": "On-Chain Record",
+        "desc": "Rekam jejak permanen di blockchain, tidak bisa dihapus"
+      },
+      "noHassle": {
+        "title": "Tanpa Ribet",
+        "desc": "Login dengan Google, tanpa perlu setup crypto wallet"
+      }
+    },
+    "success": {
+      "title": "Terima Kasih! 🎉",
+      "desc": "Kamu sudah terdaftar di waiting list ArisanAman. Kami akan menghubungi kamu melalui WhatsApp atau email saat platform siap diluncurkan.",
+      "tip": "Tips: Share halaman ini ke teman-teman arisan kamu!"
+    },
+    "footer": "© 2026 ArisanAman. Built for Indonesia 🇮🇩"
+  },
+  "faqPage": {
+    "title": "Bantuan & FAQ",
+    "subtitle": "Semua yang perlu Anda ketahui untuk menggunakan ArisanAman dengan aman dan mudah",
+    "basicTitle": "Memulai - Dasar-Dasar",
+    "moneyTitle": "Uang & Pembayaran",
+    "securityTitle": "Keamanan & Kepercayaan",
+    "techTitle": "Pertanyaan Teknis",
+    "glossaryTitle": "Glosarium - Istilah Penting",
+    "glossarySubtitle": "Penjelasan sederhana istilah-istilah yang akan Anda temui di ArisanAman",
+    "stillHaveQuestions": "Masih ada pertanyaan?",
+    "contactSupport": "Hubungi tim support kami via WhatsApp atau email. Kami siap membantu!",
+    "basic": {
+      "q1": {
+        "q": "Apa itu ArisanAman?",
+        "a": "ArisanAman adalah aplikasi arisan digital yang lebih aman dan terorganisir. Seperti arisan biasa dengan tetangga atau PKK, tapi semua catatan tersimpan digital sehingga tidak bisa dimanipulasi atau hilang."
+      },
+      "q2": {
+        "q": "Bedanya apa dengan arisan biasa?",
+        "a": "Kalau arisan biasa, catatannya sering cuma di buku tulis dan berdasarkan kepercayaan saja. Dengan ArisanAman, semua tercatat digital dan transparan. Kalau ada yang tidak bayar, ada sistem keamanan otomatis yang melindungi anggota lain."
+      },
+      "q3": {
+        "q": "Apakah saya harus mengerti teknologi atau cryptocurrency?",
+        "a": "Tidak sama sekali! ArisanAman dirancang semudah WhatsApp. Anda cukup login pakai akun Google, sisanya otomatis. Tidak perlu mengerti blockchain, wallet, atau hal-hal teknis lainnya."
+      },
+      "q4": {
+        "q": "Bagaimana cara memulai?",
+        "a": "Sangat mudah! 1) Login dengan akun Google, 2) Isi profil Anda (nama, nomor HP, kota), 3) Buat grup arisan baru atau gabung yang sudah ada. Selesai!"
+      },
+      "q5": {
+        "q": "Bisa dipakai untuk grup PKK/RT/RW saya?",
+        "a": "Tentu saja! ArisanAman cocok untuk grup PKK, RT/RW, kantor, teman-teman, atau komunitas apapun yang mau arisan dengan aman."
+      },
+      "q6": {
+        "q": "Bagaimana kalau saya kurang bisa pakai HP/aplikasi?",
+        "a": "Jangan khawatir! ArisanAman dirancang sangat sederhana. Tampilannya dalam bahasa Indonesia dan mudah dipahami. Anda juga bisa minta bantuan anak atau teman yang lebih muda untuk setup awal."
+      },
+      "q7": {
+        "q": "Bisa dipakai di HP?",
+        "a": "Bisa! ArisanAman bisa dipakai di HP, tablet, maupun komputer. Anda bisa akses lewat browser HP (Chrome, Safari, dll)."
+      },
+      "q8": {
+        "q": "Ada tutorial atau panduannya?",
+        "a": "Ada! Setelah login, ada panduan langkah demi langkah yang mudah. Anda juga bisa lihat halaman Bantuan ini kapan saja dari menu samping."
+      }
+    },
+    "money": {
+      "q1": {
+        "q": "Berapa biaya pakai ArisanAman?",
+        "a": "Buat grup arisan: GRATIS. Gabung grup: GRATIS. Bayar iuran bulanan: GRATIS (0% biaya). Biaya hanya 1.5% saat Anda menerima uang arisan. Contoh: terima Rp 1.000.000, biayanya cuma Rp 15.000."
+      },
+      "q2": {
+        "q": "Apa itu Deposit Keamanan dan kenapa perlu?",
+        "a": "Deposit Keamanan itu seperti 'uang jaminan' yang harus dibayar semua anggota di awal. Uang ini akan dikembalikan utuh di akhir arisan. Tujuannya supaya semua orang serius dan sebagai perlindungan kalau ada yang tidak bayar."
+      },
+      "q3": {
+        "q": "Kapan Deposit Keamanan saya dikembalikan?",
+        "a": "Deposit Keamanan Anda akan otomatis dikembalikan setelah arisan selesai semua (semua anggota sudah dapat giliran). Kalau Anda tidak pernah telat atau tidak bayar, Anda dapat deposit penuh kembali."
+      },
+      "q4": {
+        "q": "Bagaimana cara setor/tarik uang?",
+        "a": "Anda bisa setor uang lewat transfer bank atau metode lain. Saat mau tarik uang (baik iuran bulanan atau Deposit Keamanan), uangnya akan dikirim langsung ke rekening bank Anda."
+      },
+      "q5": {
+        "q": "Bagaimana kalau ada yang tidak bayar iuran bulanan?",
+        "a": "Kalau ada anggota yang tidak bayar setelah 7 hari, admin grup bisa laporkan. Deposit Keamanan mereka akan otomatis dipakai untuk tutup kekurangan, jadi anggota lain tidak kena dampak. Orang yang tidak bayar juga dapat 'catatan buruk' yang bisa dilihat grup lain."
+      }
+    },
+    "security": {
+      "q1": {
+        "q": "Apakah uang saya aman?",
+        "a": "Sangat aman! Uang Anda dilindungi teknologi blockchain (sistem keamanan digital) yang tidak bisa dimanipulasi. Tidak ada orang, termasuk kami atau admin, yang bisa ambil uang Anda sembarangan. Semua mengikuti aturan otomatis yang sudah ditetapkan."
+      },
+      "q2": {
+        "q": "Bagaimana kalau admin kabur bawa uang?",
+        "a": "Ini tidak bisa terjadi! Uangnya tidak dipegang admin atau orang manapun, tapi oleh sistem otomatis (smart contract). Admin hanya bisa atur jadwal arisan, tapi tidak bisa ambil uangnya."
+      },
+      "q3": {
+        "q": "Bagaimana kalau website ArisanAman tutup?",
+        "a": "Uang Anda tetap aman karena tersimpan di blockchain, bukan di website kami. Meskipun website tutup, uang masih bisa diambil lewat cara lain. Seperti uang disimpan di brankas yang Anda punya kuncinya."
+      },
+      "q4": {
+        "q": "Bagaimana saya tahu ini bukan penipuan?",
+        "a": "ArisanAman dibangun dengan teknologi yang transparan. Semua transaksi bisa diverifikasi siapa saja. Kami juga hanya ambil biaya saat Anda berhasil terima uang arisan, artinya kami untung kalau Anda puas."
+      }
+    },
+    "tech": {
+      "q1": {
+        "q": "Apa itu blockchain? Apakah saya harus mengerti?",
+        "a": "Blockchain itu seperti 'buku catatan digital' yang tidak bisa dipalsukan. Anda tidak perlu mengerti cara kerjanya, sama seperti tidak perlu mengerti mesin mobil untuk bisa nyetir. Anda cukup tahu bahwa teknologi ini membuat ArisanAman lebih aman."
+      },
+      "q2": {
+        "q": "Apa itu Smart Contract?",
+        "a": "Smart Contract itu seperti 'perjanjian otomatis'. Contoh: 'Kalau semua anggota sudah bayar, maka uang diberikan ke pemenang'. Ini semua terjadi otomatis tanpa campur tangan manusia, jadi adil dan tidak bisa dicurangi."
+      },
+      "q3": {
+        "q": "Apakah saya harus buat wallet?",
+        "a": "Tidak! ArisanAman otomatis buatkan 'wallet tidak terlihat' untuk Anda saat login dengan Google. Anda tidak perlu ingat password atau kode-kode rumit. Cukup login Google seperti biasa."
+      },
+      "q4": {
+        "q": "Apa maksudnya 'on-chain' atau 'tercatat di blockchain'?",
+        "a": "Artinya transaksi tercatat di sistem digital yang permanen dan tidak bisa diubah. Seperti struk yang tidak akan pernah hilang atau dipalsukan. Ini membuat semua transaksi transparan dan bisa diverifikasi."
+      }
+    },
+    "glossary": {
+      "term1": {
+        "term": "Arisan/Circle",
+        "def": "Kelompok tabungan dimana anggota menyetor secara berkala, dan satu anggota menerima uang setiap periode secara bergiliran."
+      },
+      "term2": {
+        "term": "Deposit Keamanan",
+        "def": "Uang jaminan yang harus dibayar semua anggota di awal. Dikembalikan utuh di akhir kalau tidak gagal bayar. Fungsinya sebagai perlindungan kalau ada yang tidak bayar."
+      },
+      "term3": {
+        "term": "Admin/Ketua Grup",
+        "def": "Orang yang membuat dan mengelola grup arisan. Admin mengatur jadwal dan anggota, tapi TIDAK BISA ambil uangnya."
+      },
+      "term4": {
+        "term": "Anggota/Member",
+        "def": "Orang-orang yang ikut grup arisan. Setiap anggota harus bayar Deposit Keamanan dan iuran bulanan."
+      },
+      "term5": {
+        "term": "Iuran/Contribution",
+        "def": "Bayaran bulanan yang harus dibayar semua anggota. Contoh: kalau arisan Rp 1.000.000 dengan 10 anggota, maka iurannya Rp 100.000/bulan."
+      },
+      "term6": {
+        "term": "Putaran/Round",
+        "def": "Satu siklus pembayaran dalam arisan. Setiap putaran, satu anggota dapat giliran terima uang. Contoh: Putaran 1 = bulan 1, Putaran 2 = bulan 2, dst."
+      },
+      "term7": {
+        "term": "Pemenang/Winner",
+        "def": "Anggota yang dapat giliran menerima uang arisan di putaran tersebut. Dipilih secara acak atau sesuai urutan yang disepakati."
+      },
+      "term8": {
+        "term": "Gagal Bayar/Default",
+        "def": "Kondisi saat anggota tidak bayar iuran bulanan setelah masa tenggang (7 hari). Yang gagal bayar akan Deposit Keamanannya dipakai dan dapat catatan buruk."
+      },
+      "term9": {
+        "term": "Social Vouching/Jaminan",
+        "def": "Kalau Anda baru dan belum punya track record, anggota lama yang baik bisa 'jamin Anda' dengan taruh uang mereka sendiri sebagai jaminan. Kalau Anda tidak bayar, mereka yang rugi."
+      },
+      "term10": {
+        "term": "Reputasi/Track Record",
+        "def": "Riwayat pembayaran Anda di ArisanAman. Reputasi bagus (selalu bayar tepat waktu) memudahkan gabung grup lain. Reputasi buruk membuat susah diterima."
+      }
+    }
+  },
+  "trustFlow": {
+    "badge": "Untuk Juri & Investor",
+    "title": "Alur Penegakan Trustless",
+    "description": "Jaminan matematis bahwa kecurangan tidak mungkin. Setiap langkah ditegakkan oleh kode smart contract, bukan kepercayaan sosial.",
+    "playAnimation": "Putar Animasi",
+    "pauseAnimation": "Jeda Animasi",
+    "showDefault": "Tampilkan Skenario Default",
+    "hideDefault": "Sembunyikan Skenario Default",
+    "step": "Langkah",
+    "howItWorks": "Cara Kerjanya:",
+    "example": "Contoh:",
+    "warning": "Peringatan:",
+    "bonus": "Bonus:",
+    "possibilities": "Kemungkinan:",
+    "whyTrustless": "Mengapa Sistem Ini Trustless",
+    "moneyLocked": {
+      "title": "Uang Terkunci di Kode",
+      "desc": "Smart contract menyimpan dana. Tidak ada manusia yang bisa mencuri atau mengalihkan."
+    },
+    "autoEnforce": {
+      "title": "Penegakan Otomatis",
+      "desc": "Hukuman terpicu otomatis. Tidak ada voting, tidak ada diskusi."
+    },
+    "transparent": {
+      "title": "Transparan & Dapat Diverifikasi",
+      "desc": "Semua transaksi di blockchain. Siapa saja bisa audit."
+    },
+    "bottomLine": "Intinya:",
+    "bottomLineText": "Curang biayanya LEBIH MAHAL daripada jujur",
+    "bottomLineSubtext": "Matematika > Kepercayaan. Deposit Keamanan (Rp 2jt) > Iuran Bulanan (Rp 1jt)",
+    "steps": {
+      "step1": {
+        "title": "Buat Arisan",
+        "subtitle": "Admin memulai",
+        "enforcement": "Smart Contract Dideploy",
+        "description": "Admin membuat arisan baru dengan mengatur nama, iuran bulanan, dan jumlah deposit keamanan.",
+        "details": [
+          "✅ Tentukan nama arisan (contoh: Arisan Keluarga)",
+          "✅ Set iuran bulanan (contoh: Rp 1.000.000)",
+          "✅ Pilih deposit keamanan (contoh: Rp 2.000.000)",
+          "✅ Atur tanggal pembayaran (contoh: tanggal 1)"
+        ],
+        "example": "Ibu Siti membuat 'Arisan RT 05' dengan iuran Rp 1jt/bulan",
+        "trustPoint": {
+          "title": "POIN KEPERCAYAAN #1: Aturan Tidak Bisa Diubah",
+          "description": "Setelah dideploy, bahkan admin tidak dapat mengubah jumlah iuran, urutan giliran, atau aturan hukuman. Semuanya ditegakkan oleh kode."
+        }
+      },
+      "step2": {
+        "title": "Gabung & Lock Deposit",
+        "subtitle": "Anggota amankan komitmen",
+        "enforcement": "WAJIB: Deposit keamanan diperlukan",
+        "description": "Anggota mengajukan diri untuk bergabung. Admin menyetujui dan anggota mengunci deposit keamanan mereka.",
+        "details": [
+          "👥 Minimal 3 anggota untuk mulai",
+          "✅ Admin approve setiap anggota",
+          "🔒 Anggota lock deposit keamanan",
+          "📝 Deposit dikembalikan setelah selesai"
+        ],
+        "example": "Ani, Budi, Citra gabung & lock deposit Rp 2jt masing-masing",
+        "warning": "Deposit akan disita jika tidak bayar iuran!",
+        "trustPoint": {
+          "title": "POIN KEPERCAYAAN #2: Deposit > Iuran",
+          "description": "Deposit keamanan SELALU lebih tinggi dari iuran bulanan. Ini membuat curang secara finansial tidak rasional. Jika Anda mencuri 1jt, Anda kehilangan 2jt.",
+          "math": "Deposit Keamanan (Rp 2jt) > Iuran Bulanan (Rp 1jt)"
+        }
+      },
+      "step3": {
+        "title": "Aktifkan Arisan",
+        "subtitle": "Mulai arisan",
+        "enforcement": "CEK OTOMATIS: Min 3 anggota",
+        "description": "Setelah min 3 anggota, admin mengatur urutan giliran dan mengaktifkan arisan.",
+        "details": [
+          "✓ Cek: Minimal 3 anggota aktif",
+          "✓ Cek: Semua anggota locked deposit",
+          "✓ Cek: Urutan giliran sudah diset",
+          "❌ Tidak bisa aktifkan jika ada cek yang gagal"
+        ],
+        "example": "Urutan: Siti → Ani → Budi → Citra. Round 1 mulai!",
+        "trustPoint": {
+          "title": "POIN KEPERCAYAAN #3: Smart Contract Validasi",
+          "description": "Aktivasi otomatis hanya ketika SEMUA persyaratan terpenuhi. Tidak ada override manusia yang mungkin. Kode kontrak menegakkan anggota minimum dan deposit."
+        }
+      },
+      "step4": {
+        "title": "Bayar Iuran Bulanan",
+        "subtitle": "Setiap bulan",
+        "enforcement": "HUKUMAN OTOMATIS jika tidak bayar",
+        "description": "Semua anggota bayar iuran bulanan. Yang sudah bayar akan dapat notifikasi WhatsApp (reminder).",
+        "details": [
+          "💰 Setiap anggota bayar iuran (contoh: Rp 1jt)",
+          "✅ Klik 'Bayar Iuran' di dashboard",
+          "📱 WhatsApp reminder untuk yang belum bayar",
+          "⏳ Masa tenggang 7 hari setelah deadline"
+        ],
+        "example": "Semua bayar Rp 1jt → Total pot: Rp 4jt",
+        "options": [
+          { "label": "✅ Semua bayar", "path": "Lanjut ke pemenang" },
+          { "label": "❌ Ada yang telat >7 hari", "path": "Dilaporkan default" }
+        ],
+        "trustPoint": {
+          "title": "POIN KEPERCAYAAN #4: Penegakan Otomatis",
+          "description": "Jika anggota tidak bayar dalam 7 hari, siapa saja bisa trigger default. Tidak ada voting, tidak ada diskusi. Smart contract OTOMATIS menyita deposit, mint DebtNFT, dan ban dari platform."
+        },
+        "defaultScenario": {
+          "trigger": "Anggota gagal bayar setelah masa tenggang 7 hari",
+          "actions": [
+            "⚡ Sita deposit keamanan (instan)",
+            "💀 Mint DebtNFT ke wallet defaulter (permanen)",
+            "📉 Skor reputasi → 0",
+            "🚫 Banned dari gabung pool baru",
+            "💰 Dana yang disita → kompensasi anggota pool"
+          ]
+        }
+      },
+      "step5": {
+        "title": "Tentukan Pemenang",
+        "subtitle": "Adil & transparan",
+        "enforcement": "Urutan giliran TETAP (on-chain)",
+        "description": "Admin tentukan pemenang sesuai urutan. Pemenang klaim uang setelah dikurangi fee 1.5%.",
+        "details": [
+          "🎯 Admin klik 'Tentukan Pemenang'",
+          "👑 Pemenang sesuai urutan giliran",
+          "💸 Pemenang klaim payout (Rp 4jt - 1.5% fee)",
+          "🔄 Ulangi untuk round berikutnya"
+        ],
+        "example": "Round 1: Siti menang! Klaim Rp 3.940.000 (sudah dikurangi fee)",
+        "math": "Payout = (Iuran × Jumlah Anggota) - Platform Fee 1.5%",
+        "trustPoint": {
+          "title": "POIN KEPERCAYAAN #5: Terbukti Adil",
+          "description": "Urutan giliran DISET SEBELUM aktivasi dan disimpan di blockchain. Siapa saja bisa verifikasi urutannya. Admin tidak punya kemampuan untuk memanipulasi siapa menang kapan."
+        }
+      },
+      "step6": {
+        "title": "Klaim Pembayaran",
+        "subtitle": "Pemenang terima dana",
+        "enforcement": "Transfer LANGSUNG dari kontrak",
+        "description": "Pemenang klik 'Klaim Payout' dan dana langsung dari smart contract ke wallet pemenang.",
+        "details": [
+          "Pemenang klik 'Klaim Payout'",
+          "Smart contract kalkulasi: (Iuran × Anggota) - 1.5% fee",
+          "Transfer langsung ke pemenang (tanpa perantara)",
+          "❌ Admin TIDAK BISA mencuri atau mengalihkan dana"
+        ],
+        "trustPoint": {
+          "title": "POIN KEPERCAYAAN #6: Tanpa Sentuhan Manusia",
+          "description": "Dana langsung dari smart contract ke wallet pemenang. Admin tidak pernah pegang uang. Secara matematis tidak mungkin untuk mencuri.",
+          "math": "Payout = (Rp 1jt × 4 anggota) - 1.5% = Rp 3.940.000"
+        }
+      },
+      "step7": {
+        "title": "Selesai & Tarik Deposit",
+        "subtitle": "Semua round selesai",
+        "enforcement": "Pengembalian deposit OTOMATIS",
+        "description": "Setelah semua anggota dapat giliran, arisan selesai. Deposit keamanan OTOMATIS dibuka.",
+        "details": [
+          "Semua anggota sudah dapat giliran",
+          "Status arisan → COMPLETED",
+          "Deposit keamanan OTOMATIS dibuka",
+          "Reputasi +1 (catatan on-chain permanen)"
+        ],
+        "example": "Semua dapat giliran! Siti, Ani, Budi, Citra tarik deposit Rp 2jt masing-masing",
+        "bonus": "✨ Reputasi bagus → Bisa vouch orang lain di arisan baru!",
+        "trustPoint": {
+          "title": "POIN KEPERCAYAAN #7: Pengembalian Terjamin",
+          "description": "Jika Anda selesaikan semua iuran, smart contract OTOMATIS mengembalikan deposit keamanan penuh Anda. Tidak perlu persetujuan admin."
+        }
+      }
+    },
+    "defaultButton": "Bagaimana kalau ada yang tidak bayar? (Klik untuk lihat)"
+  },
+  "architecture": {
+    "badge": "Gambaran Sistem",
+    "title": "Bagaimana Semuanya Terhubung",
+    "description": "Lihat arsitektur lengkap: smart contract, pool, anggota, dan sistem pendukung bekerja sama dalam sistem terdesentralisasi yang aman.",
+    "legend": {
+      "factory": "Kontrak Factory",
+      "pools": "Instance Pool",
+      "members": "Anggota",
+      "token": "Token",
+      "support": "Sistem Pendukung"
+    },
+    "components": {
+      "factory": {
+        "title": "Arisan Factory",
+        "subtitle": "Smart Contract"
+      },
+      "pool1": {
+        "title": "Pool #1",
+        "subtitle": "Arisan Keluarga"
+      },
+      "pool2": {
+        "title": "Pool #2",
+        "subtitle": "Arisan Kantor"
+      },
+      "pool3": {
+        "title": "Pool #3",
+        "subtitle": "Arisan RT"
+      },
+      "token": {
+        "title": "MockIDRX Token",
+        "subtitle": "Mata Uang"
+      },
+      "debtNft": {
+        "title": "DebtNFT",
+        "subtitle": "Sistem Hukuman"
+      },
+      "reputation": {
+        "title": "Reputasi",
+        "subtitle": "Skor On-Chain"
+      },
+      "wallet": {
+        "title": "Platform Wallet",
+        "subtitle": "Koleksi Fee"
+      }
+    }
+  }
+}
+

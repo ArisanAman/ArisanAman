@@ -1,0 +1,1014 @@
+{
+  "common": {
+    "home": "Home",
+    "login": "Login",
+    "getStarted": "Get Started",
+    "openApp": "Open App",
+    "launchApp": "Launch App",
+    "viewOnGitHub": "View on GitHub",
+    "features": "Features",
+    "howItWorks": "How it Works",
+    "security": "Security",
+    "faq": "FAQ",
+    "waitingList": "Waiting List",
+    "backToHome": "Back to Home",
+    "back": "Back",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "save": "Save",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "active": "Active",
+    "pending": "Pending",
+    "completed": "Completed",
+    "period": "Period",
+    "members": "members",
+    "month": "month",
+    "week": "week",
+    "perMonth": "/month",
+    "perWeek": "/week"
+  },
+  "header": {
+    "balance": "Balance",
+    "preparingWallet": "Preparing wallet...",
+    "creatingWallet": "Creating wallet...",
+    "loadingProfile": "Loading profile...",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "addressCopied": "Wallet address copied!",
+    "debtNFTBadge": "{count} Debt NFT",
+    "debtNFTTooltip": "Cannot vouch for members"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "arisan": "Circles",
+    "history": "History",
+    "faq": "Help & FAQ",
+    "profile": "Profile",
+    "settings": "Settings",
+    "createNew": "Create New Circle",
+    "poweredBy": "🔐 Powered by Blockchain",
+    "secureNote": "All transactions recorded on Mantle L2. Safe, transparent, and gasless."
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "subtitle": "Manage your digital savings circles easily and securely",
+    "createNew": "Create New Circle",
+    "availableBalance": "Available Balance",
+    "lockedFunds": "Locked Funds",
+    "securityDeposit": "Security deposit",
+    "myArisan": "My Circles",
+    "myArisanDesc": "Circles you've joined",
+    "noArisan": "You haven't joined any circle yet",
+    "quickInfo": "Quick Info",
+    "totalArisan": "Total Circles",
+    "activeArisan": "Active Circles",
+    "asAdmin": "As Admin",
+    "debtWarning": "You have {count} Debt NFT(s)",
+    "totalDebt": "Total debt",
+    "payDebt": "Pay off debt to restore your reputation."
+  },
+  "circles": {
+    "title": "Circles",
+    "subtitle": "Explore and manage your circles",
+    "search": "Search circles...",
+    "all": "All",
+    "admin": "Admin",
+    "member": "Member",
+    "public": "Public",
+    "allCategories": "All Categories",
+    "categories": {
+      "padukuhan": "Neighborhood",
+      "ibu": "Mothers",
+      "satpam": "Security",
+      "olahraga": "Sports",
+      "kantor": "Office",
+      "lainnya": "Others"
+    },
+    "noMatch": "No matching circles found",
+    "noArisan": "No circles yet",
+    "contribution": "Contribution",
+    "deposit": "Deposit"
+  },
+  "circle": {
+    "notFound": "Pool not found",
+    "activeMembers": "active members",
+    "copyLink": "Copy Invite Link",
+    "linkCopied": "Link copied!",
+    "shareLink": "Share this link with potential members",
+    "requestJoin": "Request to Join",
+    "waitingApproval": "Waiting Admin Approval",
+    "payContribution": "Pay Contribution",
+    "claimPayout": "Claim Payout",
+    "payDeposit": "Pay Deposit",
+    "stats": {
+      "contributionMonth": "Contribution/Month",
+      "contributionWeek": "Contribution/Week",
+      "contribution": "Contribution",
+      "securityDeposit": "Security Deposit",
+      "totalPot": "Total Pot",
+      "members": "Members"
+    },
+    "yield": {
+      "title": "Estimated Yield (5% APY)",
+      "desc": "Pool funds earn interest during the circle",
+      "perMonth": "Est. yield per month",
+      "perWeek": "Est. yield per week",
+      "total": "Total est"
+    },
+    "funds": {
+      "title": "Available Funds",
+      "balance": "Balance",
+      "deposit": "Deposit",
+      "withdrawBalance": "Withdraw Balance",
+      "withdrawDeposit": "Withdraw Deposit"
+    },
+    "admin": {
+      "actions": "Admin Actions",
+      "setRotationFirst": "Set rotation order first before activation",
+      "readyActivate": "Pool ready to activate",
+      "needMembers": "Need minimum 3 active members (current: {count})",
+      "setRotation": "Set Rotation",
+      "activatePool": "Activate Pool",
+      "allContributed": "All Members Contributed",
+      "determineWinner": "Determine winner for this period",
+      "shuffle": "Shuffle Circle"
+    },
+    "memberList": "Member List",
+    "memberListDesc": "Members in this circle",
+    "noMembers": "No members yet",
+    "you": "You",
+    "contributed": "Contributed",
+    "notContributed": "Not Contributed",
+    "waitingDeposit": "Waiting Deposit",
+    "pendingApproval": "Pending Approval",
+    "pendingMembers": "Pending Members",
+    "vouch": "Vouch",
+    "approve": "Approve",
+    "needVouch": "Needs vouch before approval",
+    "vouched": "Vouched by {count} people",
+    "noVouch": "No vouches yet",
+    "alreadyVouched": "You have already vouched for this member",
+    "cannotVouchDebtNFT": "You have Debt NFT, cannot vouch for members",
+    "cannotVouchEligibility": "You don't meet requirements to vouch (need to complete at least 1 pool with zero defaults)",
+    "vouching": "Vouching...",
+    "currentPeriod": "Current Period",
+    "winner": "Period Winner",
+    "status": "Status",
+    "readyShuffle": "Ready to shuffle",
+    "waitingContributions": "Waiting for contributions",
+    "paidCount": "Paid",
+    "paymentDate": "Payment date",
+    "everyDate": "Every date",
+    "winnerHistory": "Winner History",
+    "socialVouch": "Social Vouching",
+    "vouchRequired": "This pool requires vouching for new members.",
+    "vouchOptional": "Vouching is optional in this pool.",
+    "shareInvite": "Share Link",
+    "inviteOthers": "Invite others to join"
+  },
+  "modals": {
+    "depositConfirm": {
+      "title": "Confirm Deposit Payment",
+      "desc": "You will pay security deposit to join this circle.",
+      "amount": "Deposit Amount",
+      "yourBalance": "Your Balance",
+      "insufficient": "Insufficient balance! You need {amount} IDRX more.",
+      "note": "Security deposit will be returned after the circle completes, as long as you don't default.",
+      "payNow": "Pay Now"
+    },
+    "contributeConfirm": {
+      "title": "Confirm Contribution",
+      "desc": "You will contribute for period {period}.",
+      "amount": "Contribution Amount",
+      "payNow": "Pay Now"
+    },
+    "rotationOrder": {
+      "title": "Set Rotation Order",
+      "desc": "Determine who is eligible to receive payout.",
+      "activeMembers": "Active Members ({count} people):",
+      "howItWorks": "How Circle Works:",
+      "step1": "Confirm member list who paid deposit. This must be done BEFORE pool activation.",
+      "step2": "Done EVERY MONTH after all contribute. Randomly selects winner from those who haven't won.",
+      "confirmOrder": "Confirm Order"
+    },
+    "vouch": {
+      "title": "Vouch for Member",
+      "desc": "You will vouch for {name} with your funds.",
+      "amount": "Vouch Amount (IDRX)",
+      "placeholder": "Enter amount",
+      "minimum": "Minimum: {amount} (1x contribution)",
+      "warning": "⚠️ If {name} doesn't pay contribution, your vouch funds will be used to cover losses. Higher vouch = more trusted.",
+      "vouchNow": "Vouch Now"
+    },
+    "reportDefault": {
+      "title": "Report Default",
+      "desc": "You will report {name} for not paying contribution.",
+      "consequences": "Consequences:",
+      "consequence1": "Member will receive Debt NFT as proof of debt",
+      "consequence2": "Security deposit will be seized",
+      "consequence3": "Member's reputation will be affected",
+      "consequence4": "If there's a voucher, vouch funds will be used to cover losses",
+      "reportNow": "Report Default"
+    }
+  },
+    "create": {
+    "title": "Create New Circle",
+    "subtitle": "Set up circle details and invite members",
+    "redirecting": "Redirecting to circle page...",
+    "tooltips": {
+      "vouch": "Vouching is a commitment to cover the risk if a member defaults. Higher vouch amounts show more trust.",
+      "deposit": "Security deposit locked when joining. Will be returned after completion if no defaults occur.",
+      "yield": "Potential returns from receiving early payouts compared to waiting for the last round.",
+      "contribution": "Monthly contribution that each member must pay to the arisan pool.",
+      "rotation": "Rotation period where each member gets a turn to receive the total contributions.",
+      "category": "Category or community to group circles (e.g., neighborhood, office, sports)."
+    },
+    "step1": {
+      "title": "Circle Details",
+      "desc": "Name and member count",
+      "name": "Circle Name",
+      "namePlaceholder": "e.g. Family Savings Circle",
+      "category": "Community Category",
+      "categories": {
+        "padukuhan": "Neighborhood / Village",
+        "ibu": "Mothers / Women's Group",
+        "satpam": "Security / Guards",
+        "olahraga": "Sports (Padel, Futsal, etc)",
+        "kantor": "Office / Company",
+        "lainnya": "Others"
+      },
+      "rotationPeriod": "Rotation Period",
+      "weekly": "Weekly",
+      "weeklyDesc": "Circle rotates every week",
+      "monthly": "Monthly",
+      "monthlyDesc": "Circle rotates every month",
+      "maxMembers": "Maximum Members",
+      "people": "people",
+      "minMax": "(min. 3, max. 50)",
+      "memberError": "Member count must be between 3-50 people"
+    },
+    "step2": {
+      "title": "Monthly Contribution",
+      "desc": "Amount paid every period",
+      "selectAmount": "Select Contribution Amount",
+      "orEnter": "Or enter amount:",
+      "paymentDate": "Payment Date",
+      "everyDate": "Every date",
+      "everyMonth": "every month",
+      "maxDateNote": "Maximum date 28 to avoid issues with short months",
+      "totalPayout": "Total Payout per Turn",
+      "duration": "Circle Duration"
+    },
+    "step3": {
+      "title": "Security",
+      "desc": "Security deposit and vouch settings",
+      "depositMultiplier": "Deposit Multiplier",
+      "depositAmount": "Security deposit",
+      "vouchRequired": "Vouch Required?",
+      "vouchNo": "Not Required",
+      "vouchNoDesc": "For trusted groups",
+      "vouchYes": "Required",
+      "vouchYesDesc": "Extra security",
+      "depositInfo": {
+        "title": "About Security Deposit",
+        "item1": "Security deposit is locked during the circle",
+        "item2": "If member defaults, deposit will be seized",
+        "item3": "Deposit returned in full after circle completes",
+        "item4": "Higher multiplier = safer pool"
+      },
+      "vouchInfo": {
+        "title": "About Vouch (Social Guarantee)",
+        "item1": "Existing members guarantee new members with funds",
+        "item2": "If vouchee defaults, voucher also gets penalized",
+        "item3": "Creates social pressure to pay on time",
+        "item4": "Suitable for mixed pools (some unfamiliar members)"
+      },
+      "multipliers": {
+        "1x": "Trusted group",
+        "1,5x": "Semi-trusted",
+        "2x": "Mixed",
+        "3x": "Maximum security"
+      }
+    },
+    "step4": {
+      "title": "Circle Summary",
+      "name": "Name",
+      "members": "Members",
+      "contribution": "Contribution/Month",
+      "payout": "Payout",
+      "deposit": "Security Deposit",
+      "paymentDate": "Payment Date",
+      "vouchRequired": "Vouch Required",
+      "vouchYes": "Yes - New members must be vouched",
+      "vouchNo": "No - Anyone can join directly",
+      "totalPrepare": "Total you need to prepare",
+      "contributionDeposit": "Contribution + Deposit",
+      "createArisan": "Create Circle",
+      "creating": "Creating..."
+    },
+    "success": "Circle created successfully! 🎉",
+    "successDesc": "{name} has been created. Please invite members.",
+    "failed": "Failed to create circle",
+    "failedDesc": "An error occurred, please try again"
+  },
+  "history": {
+    "title": "Transaction History",
+    "subtitle": "All your IDRX transaction history",
+    "noTransactions": "No transactions yet",
+    "recentTransactions": "Recent Transactions",
+    "types": {
+      "faucet": "Faucet",
+      "topup": "Top Up",
+      "receive": "Received",
+      "send": "Sent"
+    },
+    "from": "from",
+    "to": "to"
+  },
+  "profile": {
+    "title": "Profile",
+    "editTitle": "Edit Profile",
+    "completeTitle": "Complete Profile",
+    "editDesc": "Update your profile information",
+    "completeDesc": "Complete your profile to use WhatsApp notification features",
+    "personalInfo": "Personal Information",
+    "personalInfoDesc": "This data is used for communication and circle notifications",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter full name",
+    "whatsapp": "WhatsApp Number",
+    "whatsappPlaceholder": "08xxxxxxxxxx",
+    "whatsappNote": "This number is used to receive payment reminders",
+    "city": "City (Optional)",
+    "cityPlaceholder": "Jakarta, Bandung, etc",
+    "saveChanges": "Save Changes",
+    "saveContinue": "Save & Continue",
+    "whyWhatsapp": "Why WhatsApp?",
+    "whyWhatsappDesc": "Circle admins can send payment reminders directly to your WhatsApp. Your data is safe and not shared with third parties.",
+    "profileRequired": "Profile Required",
+    "profileRequiredDesc": "Please complete your profile to continue using the application. This information is needed for circle notifications and communications.",
+    "requiredFields": "Please fill in all required fields"
+  },
+  "login": {
+    "welcomeBack": "Welcome back",
+    "signInDesc": "Sign in to access your circles",
+    "continueGoogle": "Continue with Google",
+    "terms": "Terms",
+    "privacy": "Privacy Policy",
+    "agreeTerms": "By continuing, you agree to our",
+    "and": "and",
+    "walletAuto": "🔐 Your wallet is created automatically.",
+    "noSeedPhrase": "No seed phrases, no gas fees needed."
+  },
+  "landing": {
+    "badge": "Built on Mantle L2 • Gasless Transactions",
+    "heroLine1": "Traditional arisan,",
+    "heroLine2": "zero scam risk",
+    "heroDesc": "The first on-chain ROSCA for Indonesia. Security deposits protect every member. Defaulters are penalized. Your savings are safe.",
+    "checkSecurity": "Security deposits required",
+    "checkReputation": "On-chain reputation",
+    "checkNoCrypto": "No crypto knowledge needed",
+    "startCircle": "Start Your Circle",
+    "seeHowItWorks": "See How It Works",
+    "stats": {
+      "protectedVolume": "Protected Volume",
+      "activeCircles": "Active Circles",
+      "defaultRate": "Default Rate",
+      "platformFee": "Platform Fee Only"
+    },
+    "problem": {
+      "badge": "The Problem",
+      "title": "Traditional arisan is",
+      "titleHighlight": "risky",
+      "desc": "Billions of rupiah circulate in informal arisan groups every year. When trust breaks, everyone loses.",
+      "traditional": "Traditional Arisan",
+      "traditionalItems": {
+        "runAway": "Members can run away after receiving pot",
+        "noCollateral": "No collateral or security deposit",
+        "noRecord": "No record of past defaults",
+        "trustOnly": "Relies purely on personal trust"
+      },
+      "arisanaman": "ArisanAman",
+      "arisanamanItems": {
+        "depositLock": "Security deposit locks prevent runaways",
+        "loseDeposit": "Defaulters lose deposit + get Debt NFT",
+        "onChainRep": "On-chain reputation follows forever",
+        "smartContract": "Smart contract enforced rules"
+      }
+    },
+    "howItWorks": {
+      "title": "How it works",
+      "desc": "Simple 5-step process. Everything happens on-chain, transparently.",
+      "steps": {
+        "step1": {
+          "num": "01",
+          "title": "Create or Join Circle",
+          "desc": "Admin creates a pool with contribution amount, security deposit, and member limit. Others request to join."
+        },
+        "step2": {
+          "num": "02",
+          "title": "Lock Security Deposit",
+          "desc": "Each approved member locks their security deposit. This protects the pool from defaulters."
+        },
+        "step3": {
+          "num": "03",
+          "title": "Monthly Contributions",
+          "desc": "Every month, all members contribute. 7-day grace period ensures everyone has time to pay."
+        },
+        "step4": {
+          "num": "04",
+          "title": "Winner Takes Pool",
+          "desc": "Admin determines the winner. Winner claims the pooled amount minus 1.5% platform fee."
+        },
+        "step5": {
+          "num": "05",
+          "title": "Withdraw & Complete",
+          "desc": "After all rounds, members withdraw their security deposit. Reputation updated on-chain."
+        }
+      }
+    },
+    "features": {
+      "title": "Built for safety",
+      "desc": "Multiple layers of protection ensure your arisan is secure and fair.",
+      "items": {
+        "securityDeposit": {
+          "highlight": "Anti-scam protection",
+          "title": "Security Deposit System",
+          "desc": "Every member locks collateral before joining. Defaulters lose their deposit, protecting other members."
+        },
+        "socialVouching": {
+          "highlight": "Community trust layer",
+          "title": "Social Vouching",
+          "desc": "Trusted members can vouch for newcomers by staking their own funds. Creates community accountability."
+        },
+        "gasless": {
+          "highlight": "Zero crypto knowledge needed",
+          "title": "Gasless Experience",
+          "desc": "No wallet setup, no gas fees. Login with Google and start immediately. Web2 simplicity, Web3 security."
+        },
+        "debtNft": {
+          "highlight": "On-chain credit history",
+          "title": "Debt NFT Records",
+          "desc": "Defaulters receive a permanent on-chain record. Their reputation follows them across all pools."
+        },
+        "reputation": {
+          "highlight": "Trustless credit scoring",
+          "title": "Reputation System",
+          "desc": "Build your on-chain credit score. Completed pools and zero defaults unlock premium features."
+        },
+        "transparentFees": {
+          "highlight": "Fair & transparent",
+          "title": "Transparent Fees",
+          "desc": "Only 1.5% fee on winning payout. No hidden charges. Pool creation, joining, and withdrawals are FREE."
+        }
+      }
+    },
+    "security": {
+      "badge": "Security Architecture",
+      "title": "4 layers of protection",
+      "desc": "We don't just rely on trust. Every member is protected by multiple security mechanisms enforced by smart contracts on the blockchain.",
+      "layers": {
+        "layer1": {
+          "title": "Security Deposit",
+          "desc": "Collateral locked before participation"
+        },
+        "layer2": {
+          "title": "Social Vouching",
+          "desc": "Community members stake for newcomers"
+        },
+        "layer3": {
+          "title": "Debt NFT",
+          "desc": "Permanent record of defaults"
+        },
+        "layer4": {
+          "title": "Reputation Score",
+          "desc": "On-chain credit history"
+        }
+      },
+      "defaultTitle": "What happens when someone defaults?",
+      "defaultSteps": {
+        "step1": "Admin reports the default after 7-day grace period",
+        "step2": "Security deposit is automatically liquidated",
+        "step3": "Any vouches received are also liquidated",
+        "step4": "Recovered funds compensate the pool",
+        "step5": "Defaulter receives Debt NFT (permanent record)"
+      }
+    },
+    "comparison": {
+      "title": "Traditional vs ArisanAman",
+      "feature": "Feature",
+      "traditional": "Traditional",
+      "items": {
+        "scamProtection": "Scam Protection",
+        "transparentRecords": "Transparent Records",
+        "defaultAccountability": "Default Accountability",
+        "creditHistory": "Credit History",
+        "noSetupFee": "No Setup Fee",
+        "communityTrust": "Community Trust"
+      }
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "desc": "Everything you need to know about ArisanAman",
+      "items": {
+        "q1": {
+          "q": "What happens if someone doesn't pay?",
+          "a": "If a member misses their contribution after the 7-day grace period, the admin can report them as defaulted. Their security deposit is liquidated to compensate the pool, and they receive a Debt NFT marking their default on-chain. Any vouches they received are also liquidated."
+        },
+        "q2": {
+          "q": "How is the winner determined?",
+          "a": "The admin triggers winner determination after all members have contributed. An on-chain random selection picks from eligible members (those who haven't won yet). The selection uses block data for randomness and is fully transparent."
+        },
+        "q3": {
+          "q": "When can I withdraw my security deposit?",
+          "a": "Security deposits can only be withdrawn after the pool is completed (all rounds finished) or cancelled (before activation). Active members in completed pools get their full deposit back."
+        },
+        "q4": {
+          "q": "What is social vouching?",
+          "a": "Active members with good reputation (completed pools, zero defaults) can vouch for new joiners by locking their own funds. If the vouchee defaults, the voucher loses their stake. This creates social accountability and helps newcomers join pools."
+        },
+        "q5": {
+          "q": "Do I need cryptocurrency knowledge?",
+          "a": "No! ArisanAman is designed for everyone. Just login with Google, and everything happens behind the scenes. No wallet setup, no gas fees to worry about. It feels like a regular app."
+        },
+        "q6": {
+          "q": "What are the fees?",
+          "a": "Creating pools: FREE. Joining pools: FREE. Monthly contributions: 0% fee. Withdrawals: FREE. The only fee is 1.5% on the winning payout when you claim your prize."
+        },
+        "q7": {
+          "q": "What is a Debt NFT?",
+          "a": "When someone defaults, they receive a non-transferable NFT that permanently records their default on the blockchain. This serves as an on-chain credit record that other pool admins can check before approving members."
+        },
+        "q8": {
+          "q": "How many members do I need to start?",
+          "a": "A minimum of 3 active members (who have locked their security deposit) is required to activate a pool. The maximum is set by the pool creator."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to start your safe arisan?",
+      "desc": "Create your first circle in under 2 minutes. No wallet setup, no gas fees. Just login with Google and invite your community."
+    },
+    "footer": {
+      "brand": "arisan",
+      "brandHighlight": "aman",
+      "desc": "The first on-chain ROSCA for Indonesia. Bringing trust to traditional community savings through blockchain technology.",
+      "product": "Product",
+      "links": "Links",
+      "builtFor": "Built for Indonesia 🇮🇩 • Mantle Hackathon 2026",
+      "contracts": "Smart contracts on Mantle Sepolia"
+    }
+  },
+  "waitlist": {
+    "badge": "Coming Soon",
+    "title": "Join the",
+    "titleHighlight": "Waiting List",
+    "desc": "ArisanAman is currently in development. Register now to be the first to try Indonesia's first on-chain arisan platform.",
+    "first": "first",
+    "stats": {
+      "registered": "People registered",
+      "adminsWaiting": "Group admins waiting",
+      "thisWeek": "Registered this week"
+    },
+    "form": {
+      "title": "Join Waiting List",
+      "name": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "email": "Email",
+      "emailPlaceholder": "example@email.com",
+      "whatsapp": "WhatsApp Number",
+      "whatsappPlaceholder": "08xxxxxxxxxx",
+      "city": "City",
+      "cityPlaceholder": "Jakarta, Bandung, Surabaya, etc",
+      "role": "Role in Arisan",
+      "rolePlaceholder": "Select role",
+      "roleAdmin": "Admin/Group Leader",
+      "roleMember": "Member",
+      "roleBoth": "Both (Admin & Member)",
+      "groupSize": "Arisan Group Size",
+      "groupSizePlaceholder": "Select size",
+      "groupSize5": "5-10 people",
+      "groupSize11": "11-20 people",
+      "groupSize21": "21-50 people",
+      "groupSize50": "50+ people",
+      "reason": "What do you expect from ArisanAman? (optional)",
+      "reasonPlaceholder": "Tell us about your arisan experience or features you want...",
+      "submit": "Register Now",
+      "submitting": "Registering...",
+      "privacy": "Your data is safe and will not be shared with third parties."
+    },
+    "benefits": {
+      "title": "Early Adopter Benefits 🚀",
+      "earlyAccess": {
+        "title": "Exclusive Early Access",
+        "desc": "Be the first to try ArisanAman before public launch"
+      },
+      "zeroFee": {
+        "title": "Zero Platform Fee",
+        "desc": "Free platform fee for the first 3 months for early adopters"
+      },
+      "updates": {
+        "title": "Direct Updates",
+        "desc": "Get notified immediately when new features launch"
+      },
+      "community": {
+        "title": "Priority Community",
+        "desc": "Join exclusive WhatsApp group for early adopters"
+      }
+    },
+    "launch": {
+      "title": "🎯 Target Launch: Q1 2026",
+      "desc": "We're in the final development stage. You'll be the first to know when ArisanAman is ready to use."
+    },
+    "shareTip": "💡 Tip: Share this page with your arisan friends so you can get access together at launch!",
+    "why": {
+      "title": "Why ArisanAman?",
+      "desc": "Traditional arisan has big risks: members running away after getting their turn, no collateral, and no track record. ArisanAman solves these problems.",
+      "securityDeposit": {
+        "title": "Security Deposit",
+        "desc": "Every member must deposit collateral before joining"
+      },
+      "onChainRecord": {
+        "title": "On-Chain Record",
+        "desc": "Permanent track record on blockchain, cannot be deleted"
+      },
+      "noHassle": {
+        "title": "No Hassle",
+        "desc": "Login with Google, no need to setup crypto wallet"
+      }
+    },
+    "success": {
+      "title": "Thank You! 🎉",
+      "desc": "You're now registered on the ArisanAman waiting list. We'll contact you via WhatsApp or email when the platform is ready to launch.",
+      "tip": "Tip: Share this page with your arisan friends!"
+    },
+    "footer": "© 2026 ArisanAman. Built for Indonesia 🇮🇩"
+  },
+  "faqPage": {
+    "title": "Help & FAQ",
+    "subtitle": "Everything you need to know to use ArisanAman safely and easily",
+    "basicTitle": "Getting Started - Basics",
+    "moneyTitle": "Money & Payments",
+    "securityTitle": "Security & Trust",
+    "techTitle": "Technical Questions",
+    "glossaryTitle": "Glossary - Important Terms",
+    "glossarySubtitle": "Simple explanations of terms you'll encounter in ArisanAman",
+    "stillHaveQuestions": "Still have questions?",
+    "contactSupport": "Contact our support team via WhatsApp or email. We're here to help!",
+    "basic": {
+      "q1": {
+        "q": "What is ArisanAman?",
+        "a": "ArisanAman is a digital arisan application that's safer and more organized. Like regular arisan with neighbors or PKK, but all records are stored digitally so nothing can be manipulated or lost."
+      },
+      "q2": {
+        "q": "How is this different from regular arisan?",
+        "a": "In regular arisan, records are often just written in notebooks and based on trust alone. With ArisanAman, everything is recorded digitally and transparently. If someone doesn't pay, there's an automatic security system that protects other members."
+      },
+      "q3": {
+        "q": "Do I need to understand technology or cryptocurrency?",
+        "a": "Not at all! ArisanAman is designed to be as easy as WhatsApp. You just need to login with your Google account, and everything else is automatic. No need to understand blockchain, wallets, or other technical things."
+      },
+      "q4": {
+        "q": "How do I start?",
+        "a": "Very easy! 1) Login with your Google account, 2) Fill in your profile (name, phone number, city), 3) Create a new arisan group or join an existing one. That's it!"
+      },
+      "q5": {
+        "q": "Can I use this with my PKK/RT/RW group?",
+        "a": "Absolutely! ArisanAman is perfect for PKK groups, neighborhood associations, office groups, friend groups, or any community that wants to organize arisan safely."
+      },
+      "q6": {
+        "q": "What if I'm not good with phones/apps?",
+        "a": "Don't worry! ArisanAman is designed to be very simple. The interface is in Indonesian and easy to understand. You can also ask for help from younger family members or friends to set it up initially."
+      },
+      "q7": {
+        "q": "Can I use this on my phone?",
+        "a": "Yes! ArisanAman works on phones, tablets, and computers. You can access it through your phone's browser (Chrome, Safari, etc.)."
+      },
+      "q8": {
+        "q": "Is there a tutorial or guide?",
+        "a": "Yes! After you login, there are simple step-by-step guides. You can also see this Help page anytime from the side menu."
+      }
+    },
+    "money": {
+      "q1": {
+        "q": "How much does it cost to use ArisanAman?",
+        "a": "Creating an arisan group: FREE. Joining a group: FREE. Monthly payments: FREE (0% fee). The only fee is 1.5% when you receive the arisan payout. For example, if you receive Rp 1,000,000, the fee is only Rp 15,000."
+      },
+      "q2": {
+        "q": "What is Security Deposit and why is it needed?",
+        "a": "Security Deposit is like a 'good faith deposit' that all members must pay at the beginning. This money will be returned in full at the end of the arisan. Its purpose is to ensure everyone is serious and as protection if someone doesn't pay."
+      },
+      "q3": {
+        "q": "When will my Security Deposit be returned?",
+        "a": "Your Security Deposit will be automatically returned after the arisan is completely finished (all members have received their turn). If you have never been late or missed payments, you'll get your full deposit back."
+      },
+      "q4": {
+        "q": "How do I deposit/withdraw money?",
+        "a": "You can deposit money through bank transfer or other methods. When you want to withdraw (either monthly contributions or Security Deposit), the money will be sent directly to your bank account."
+      },
+      "q5": {
+        "q": "What if someone doesn't pay their monthly contribution?",
+        "a": "If a member doesn't pay after 7 days, the group admin can report them. Their Security Deposit will be automatically used to cover the shortage, so other members are not affected. The person who doesn't pay will also get a 'bad record' that other groups can see."
+      }
+    },
+    "security": {
+      "q1": {
+        "q": "Is my money safe?",
+        "a": "Very safe! Your money is protected by blockchain technology (digital security system) that cannot be manipulated. No one, including us or the admin, can take your money arbitrarily. Everything follows automatic rules that have been set."
+      },
+      "q2": {
+        "q": "What if the admin runs away with the money?",
+        "a": "This cannot happen! The money is not held by the admin or any person, but by an automatic system (smart contract). The admin can only manage the arisan schedule, but cannot take the money."
+      },
+      "q3": {
+        "q": "What if the ArisanAman website closes?",
+        "a": "Your money remains safe because it's stored on the blockchain, not on our website. Even if the website closes, the money can still be retrieved through other means. It's like money stored in a safe that you have the key to."
+      },
+      "q4": {
+        "q": "How do I know this isn't a scam?",
+        "a": "ArisanAman is built with transparent technology. All transactions can be verified by anyone. We also only charge a fee when you successfully receive the arisan payout, meaning we only profit if you're satisfied."
+      }
+    },
+    "tech": {
+      "q1": {
+        "q": "What is blockchain? Do I need to understand it?",
+        "a": "Blockchain is like a 'digital ledger' that cannot be falsified. You don't need to understand how it works, just like you don't need to understand how a car engine works to drive. You just need to know that this technology makes ArisanAman safer."
+      },
+      "q2": {
+        "q": "What is a Smart Contract?",
+        "a": "A Smart Contract is like an 'automatic agreement'. For example: 'If all members have paid, then the payout is given to the winner'. This all happens automatically without human intervention, so it's fair and cannot be cheated."
+      },
+      "q3": {
+        "q": "Do I need to create a wallet?",
+        "a": "No! ArisanAman automatically creates an 'invisible wallet' for you when you login with Google. You don't need to remember passwords or complicated codes. Just login with Google like usual."
+      },
+      "q4": {
+        "q": "What is 'on-chain' or 'recorded on blockchain'?",
+        "a": "It means the transaction is recorded in a digital system that is permanent and cannot be changed. Like a receipt that can never be lost or falsified. This makes all transactions transparent and verifiable."
+      }
+    },
+    "glossary": {
+      "term1": {
+        "term": "Arisan/Circle",
+        "def": "A savings group where members contribute periodically, and one member receives the payout each period in rotation."
+      },
+      "term2": {
+        "term": "Security Deposit",
+        "def": "A good faith deposit that must be paid by all members at the beginning. Returned in full at the end if you're not in default. Functions as protection if someone doesn't pay."
+      },
+      "term3": {
+        "term": "Admin/Group Leader",
+        "def": "The person who creates and manages the arisan group. Admin manages the schedule and members, but CANNOT take the money."
+      },
+      "term4": {
+        "term": "Member/Participant",
+        "def": "People who join an arisan group. Each member must pay a Security Deposit and monthly contributions."
+      },
+      "term5": {
+        "term": "Contribution",
+        "def": "Monthly payment that must be paid by all members. For example: if the arisan is Rp 1,000,000 with 10 members, then the contribution is Rp 100,000/month."
+      },
+      "term6": {
+        "term": "Round/Period",
+        "def": "One payment cycle in arisan. Each round, one member gets their turn to receive the payout. For example, Round 1 = month 1, Round 2 = month 2, and so on."
+      },
+      "term7": {
+        "term": "Winner/Recipient",
+        "def": "The member who gets their turn to receive the arisan payout in that round. Selected randomly or according to the agreed order."
+      },
+      "term8": {
+        "term": "Default/Non-payment",
+        "def": "Condition when a member doesn't pay their monthly contribution after the grace period (7 days). Those in default will have their Security Deposit used and receive a bad record."
+      },
+      "term9": {
+        "term": "Social Vouching/Guarantee",
+        "def": "If you're new and don't have a track record yet, an existing good member can 'vouch for you' by putting up their own money as collateral. If you don't pay, they lose their money."
+      },
+      "term10": {
+        "term": "Reputation/Track Record",
+        "def": "Your payment history in ArisanAman. Good reputation (always pays on time) makes it easier to join other groups. Bad reputation makes it difficult to be accepted."
+      }
+    }
+  },
+  "trustFlow": {
+    "badge": "For Judges & Investors",
+    "title": "Trustless Enforcement Flow",
+    "description": "Mathematical guarantee that cheating is impossible. Every step is enforced by smart contract code, not social trust.",
+    "playAnimation": "Play Animation",
+    "pauseAnimation": "Pause Animation",
+    "showDefault": "Show Default Scenario",
+    "hideDefault": "Hide Default Scenario",
+    "step": "Step",
+    "howItWorks": "How It Works:",
+    "example": "Example:",
+    "warning": "Warning:",
+    "bonus": "Bonus:",
+    "possibilities": "Possibilities:",
+    "whyTrustless": "Why This System Is Trustless",
+    "moneyLocked": {
+      "title": "Money Locked in Code",
+      "desc": "Smart contract holds funds. No human can steal or redirect."
+    },
+    "autoEnforce": {
+      "title": "Automatic Enforcement",
+      "desc": "Penalties trigger automatically. No voting, no discussion."
+    },
+    "transparent": {
+      "title": "Transparent & Verifiable",
+      "desc": "All transactions on blockchain. Anyone can audit."
+    },
+    "bottomLine": "Bottom Line:",
+    "bottomLineText": "Cheating costs MORE than honest participation",
+    "bottomLineSubtext": "Math > Trust. Security Deposit (Rp 2jt) > Monthly Contribution (Rp 1jt)",
+    "steps": {
+      "step1": {
+        "title": "Create Pool",
+        "subtitle": "Admin sets up arisan",
+        "enforcement": "Smart Contract Deployed",
+        "description": "Admin creates a new arisan by setting the name, monthly contribution, and security deposit amount.",
+        "details": [
+          "✅ Set arisan name (e.g., Family Arisan)",
+          "✅ Set monthly contribution (e.g., Rp 1,000,000)",
+          "✅ Choose security deposit (e.g., Rp 2,000,000)",
+          "✅ Set payment date (e.g., 1st of month)"
+        ],
+        "example": "Mrs. Siti creates 'RT 05 Arisan' with Rp 1jt/month contribution",
+        "trustPoint": {
+          "title": "TRUST POINT #1: Rules Can't Be Changed",
+          "description": "Once deployed, even the admin cannot modify contribution amounts, rotation order, or penalty rules. Everything is enforced by code."
+        }
+      },
+      "step2": {
+        "title": "Join & Lock Deposit",
+        "subtitle": "Members secure commitment",
+        "enforcement": "MANDATORY: Security deposit required",
+        "description": "Members apply to join. Admin approves and members lock their security deposit.",
+        "details": [
+          "👥 Minimum 3 members to start",
+          "✅ Admin approves each member",
+          "🔒 Members lock security deposit",
+          "📝 Deposit returned after completion"
+        ],
+        "example": "Ani, Budi, Citra join & lock Rp 2jt deposit each",
+        "warning": "Deposit will be seized if you don't pay contributions!",
+        "trustPoint": {
+          "title": "TRUST POINT #2: Deposit > Contribution",
+          "description": "Security deposit is ALWAYS higher than monthly contribution. This makes cheating financially irrational. If you steal 1jt, you lose 2jt.",
+          "math": "Security Deposit (Rp 2jt) > Monthly Contribution (Rp 1jt)"
+        }
+      },
+      "step3": {
+        "title": "Activate Pool",
+        "subtitle": "Start the arisan",
+        "enforcement": "AUTOMATIC CHECK: Min 3 members",
+        "description": "After min 3 members, admin sets rotation order and activates arisan.",
+        "details": [
+          "✓ Check: At least 3 active members",
+          "✓ Check: All members locked deposit",
+          "✓ Check: Rotation order set",
+          "❌ Cannot activate if any check fails"
+        ],
+        "example": "Order: Siti → Ani → Budi → Citra. Round 1 starts!",
+        "trustPoint": {
+          "title": "TRUST POINT #3: Smart Contract Validates",
+          "description": "Activation is automatic only when ALL requirements met. No human override possible. Contract code enforces minimum members and deposits."
+        }
+      },
+      "step4": {
+        "title": "Monthly Contribution",
+        "subtitle": "Every month",
+        "enforcement": "AUTOMATIC PENALTY if unpaid",
+        "description": "All members pay monthly contribution. Those who paid get WhatsApp notification (reminder).",
+        "details": [
+          "💰 Each member pays contribution (e.g., Rp 1jt)",
+          "✅ Click 'Pay Contribution' in dashboard",
+          "📱 WhatsApp reminder for those who haven't paid",
+          "⏳ Grace period 7 days after deadline"
+        ],
+        "example": "Everyone pays Rp 1jt → Total pot: Rp 4jt",
+        "options": [
+          { "label": "✅ Everyone pays", "path": "Continue to winner" },
+          { "label": "❌ Someone late >7 days", "path": "Reported default" }
+        ],
+        "trustPoint": {
+          "title": "TRUST POINT #4: Automatic Enforcement",
+          "description": "If member doesn't pay within 7 days, anyone can trigger default. No voting, no discussion. Smart contract AUTOMATICALLY seizes deposit, mints DebtNFT, and bans from platform."
+        },
+        "defaultScenario": {
+          "trigger": "Member fails to contribute after 7-day grace",
+          "actions": [
+            "⚡ Seize security deposit (instant)",
+            "💀 Mint DebtNFT to defaulter's wallet (permanent)",
+            "📉 Reputation score → 0",
+            "🚫 Banned from joining new pools",
+            "💰 Seized funds → compensate pool members"
+          ]
+        }
+      },
+      "step5": {
+        "title": "Determine Winner",
+        "subtitle": "Fair & transparent",
+        "enforcement": "FIXED rotation order (on-chain)",
+        "description": "Admin determines winner according to order. Winner claims money after 1.5% fee deduction.",
+        "details": [
+          "🎯 Admin clicks 'Determine Winner'",
+          "👑 Winner according to rotation order",
+          "💸 Winner claims payout (Rp 4jt - 1.5% fee)",
+          "🔄 Repeat for next round"
+        ],
+        "example": "Round 1: Siti wins! Claims Rp 3,940,000 (after fee deduction)",
+        "math": "Payout = (Contribution × Members) - Platform Fee 1.5%",
+        "trustPoint": {
+          "title": "TRUST POINT #5: Provably Fair",
+          "description": "Rotation order is SET BEFORE activation and stored on blockchain. Anyone can verify the order. Admin has zero ability to manipulate who wins when."
+        }
+      },
+      "step6": {
+        "title": "Claim Payout",
+        "subtitle": "Winner receives funds",
+        "enforcement": "DIRECT transfer from contract",
+        "description": "Winner clicks 'Claim Payout' and funds go directly from smart contract to winner's wallet.",
+        "details": [
+          "Winner clicks 'Claim Payout'",
+          "Smart contract calculates: (Contributions × Members) - 1.5% fee",
+          "Direct transfer to winner (no middleman)",
+          "❌ Admin CANNOT steal or redirect funds"
+        ],
+        "trustPoint": {
+          "title": "TRUST POINT #6: No Human Touch",
+          "description": "Funds go DIRECTLY from smart contract to winner's wallet. Admin never holds money. Mathematically impossible to steal.",
+          "math": "Payout = (Rp 1jt × 4 members) - 1.5% = Rp 3,940,000"
+        }
+      },
+      "step7": {
+        "title": "Complete & Withdraw",
+        "subtitle": "All rounds finished",
+        "enforcement": "AUTOMATIC deposit return",
+        "description": "After all members received their turn, arisan is complete. Security deposits AUTOMATICALLY unlocked.",
+        "details": [
+          "All members received their turn",
+          "Pool status → COMPLETED",
+          "Security deposits AUTOMATICALLY unlocked",
+          "Reputation +1 (permanent on-chain record)"
+        ],
+        "example": "Everyone got their turn! Siti, Ani, Budi, Citra withdraw Rp 2jt deposit each",
+        "bonus": "✨ Good reputation → Can vouch for others in new arisan!",
+        "trustPoint": {
+          "title": "TRUST POINT #7: Guaranteed Return",
+          "description": "If you complete all contributions, smart contract AUTOMATICALLY returns your full security deposit. No admin approval needed."
+        }
+      }
+    },
+    "defaultButton": "What if someone doesn't pay? (Click to see)"
+  },
+  "architecture": {
+    "badge": "System Overview",
+    "title": "How Everything Connects",
+    "description": "See the complete architecture: smart contracts, pools, members, and support systems working together in a secure, decentralized system.",
+    "legend": {
+      "factory": "Factory Contract",
+      "pools": "Pool Instances",
+      "members": "Members",
+      "token": "Token",
+      "support": "Support Systems"
+    },
+    "components": {
+      "factory": {
+        "title": "Arisan Factory",
+        "subtitle": "Smart Contract"
+      },
+      "pool1": {
+        "title": "Pool #1",
+        "subtitle": "Family Arisan"
+      },
+      "pool2": {
+        "title": "Pool #2",
+        "subtitle": "Office Arisan"
+      },
+      "pool3": {
+        "title": "Pool #3",
+        "subtitle": "RT Arisan"
+      },
+      "token": {
+        "title": "MockIDRX Token",
+        "subtitle": "Currency"
+      },
+      "debtNft": {
+        "title": "DebtNFT",
+        "subtitle": "Penalty System"
+      },
+      "reputation": {
+        "title": "Reputation",
+        "subtitle": "On-Chain Score"
+      },
+      "wallet": {
+        "title": "Platform Wallet",
+        "subtitle": "Fee Collection"
+      }
+    }
+  }
+}
+
